@@ -1,0 +1,131 @@
+---
+// 这是 Astro 的代码围栏（Frontmatter），写 JavaScript 逻辑的地方
+// 你可以在这里定义页面标题，后面在 HTML 里使用
+const pageTitle = "Edge 工具箱 - 独立开发者小明";
+---
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{pageTitle}</title>
+    <style>
+        /* 直接在 astro 文件里写 CSS，简单粗暴 */
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+            background: #fafafa;
+            color: #1e1e1e;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .subtitle {
+            color: #555;
+            margin-bottom: 3rem;
+            border-left: 4px solid #0078d4;
+            padding-left: 1rem;
+        }
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+        }
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            border: 1px solid #eaeaea;
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.08);
+        }
+        .card h3 {
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .badge {
+            background: #0078d4;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 20px;
+            font-size: 0.7rem;
+            font-weight: 500;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 1rem;
+            background: #0078d4;
+            color: white;
+            text-decoration: none;
+            padding: 8px 16px;
+            border-radius: 24px;
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+        .btn:hover {
+            background: #106ebe;
+        }
+        footer {
+            margin-top: 4rem;
+            text-align: center;
+            color: #888;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🧰 Edge 工具箱</h1>
+        <div class="subtitle">
+            独立开发者 · 为 Microsoft Edge 打造效率插件
+        </div>
+    </header>
+
+    <main>
+        <h2>📦 我的 Edge 插件</h2>
+        <div class="card-grid">
+            <!-- 卡片 1：稍后阅读 -->
+            <div class="card">
+                <h3>
+                    📖 稍后阅读·精 
+                    <span class="badge">Edge 插件</span>
+                </h3>
+                <p>一键保存网页，自动提取正文，支持标签管理，离线可读。</p>
+                <a href="#" class="btn">前往 Edge 商店 →</a>
+            </div>
+            <!-- 卡片 2：标签页整理 -->
+            <div class="card">
+                <h3>
+                    🗂️ Tab Manager Pro 
+                    <span class="badge">Edge 插件</span>
+                </h3>
+                <p>批量关闭、分组、休眠标签页，拯救你的内存和注意力。</p>
+                <a href="#" class="btn">前往 Edge 商店 →</a>
+            </div>
+            <!-- 卡片 3：新闻聚合（预告） -->
+            <div class="card">
+                <h3>
+                    🌍 寰球简报 
+                    <span class="badge">开发中</span>
+                </h3>
+                <p>实时收集各国新闻头条，极简阅读（即将上线侧边栏版）。</p>
+                <a href="#" class="btn" style="background:#888;">敬请期待</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        © 2026 小明 · 由 Astro 驱动 · 托管于 Cloudflare
+    </footer>
+</body>
+</html>
